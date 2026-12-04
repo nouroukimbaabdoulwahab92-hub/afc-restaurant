@@ -1,0 +1,8 @@
+# Fichiers de travail, à ne pas publier
+_photos-originales/
+_ancienne-version/
+
+# Fichiers système
+.DS_Store
+Thumbs.db
+desktop.ini

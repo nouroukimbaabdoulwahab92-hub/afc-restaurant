@@ -1,0 +1,494 @@
+<!doctype html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>AFC Restaurant, Niamey | Le bon goût à chaque bouchée</title>
+  <meta name="description" content="AFC Restaurant à Niamey, en face du Centre aéré : le poulet pané doux et croustillant, tiep, riz yassa, grillades, sandwichs et boissons. Ouvert tous les jours de 11h à 1h. Livraison au 76 69 16 46.">
+  <meta name="theme-color" content="#C8161D">
+  <meta property="og:title" content="AFC Restaurant, Niamey">
+  <meta property="og:description" content="Le poulet pané doux et croustillant, et toute une carte de plats. Tous les jours de 11h à 1h, en face du Centre aéré.">
+  <meta property="og:image" content="images/og-afc.jpg">
+  <meta property="og:type" content="restaurant">
+  <link rel="icon" type="image/png" href="images/favicon.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400..700;1,9..144,400..600&family=Figtree:wght@400..600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css?v=5">
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Restaurant",
+    "name": "AFC Restaurant",
+    "alternateName": "Amel's Fried Chicken",
+    "servesCuisine": ["Poulet pané", "Grillades", "Cuisine africaine"],
+    "telephone": "+227 76 69 16 46",
+    "address": { "@type": "PostalAddress", "streetAddress": "En face du Centre aéré", "addressLocality": "Niamey", "addressCountry": "NE" },
+    "openingHours": "Mo-Su 11:00-01:00",
+    "priceRange": "500 - 15 000 F CFA",
+    "paymentAccepted": "Espèces",
+    "image": "images/og-afc.jpg"
+  }
+  </script>
+</head>
+<body>
+
+  <svg width="0" height="0" style="position:absolute" aria-hidden="true" focusable="false">
+    <symbol id="i-phone" viewBox="0 0 24 24"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.8 19.8 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.12 4.18 2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.13.96.36 1.9.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.9.34 1.85.57 2.81.7A2 2 0 0 1 22 16.92z"/></symbol>
+    <symbol id="i-pin" viewBox="0 0 24 24"><path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0z"/><circle cx="12" cy="10" r="3"/></symbol>
+    <symbol id="i-cash" viewBox="0 0 24 24"><rect x="2" y="6" width="20" height="12" rx="2"/><circle cx="12" cy="12" r="2.5"/><path d="M6 12h.01M18 12h.01"/></symbol>
+    <symbol id="i-car" viewBox="0 0 24 24"><path d="M5 17h14M6 17v2M18 17v2M3 13l2-6a2 2 0 0 1 1.9-1.4h10.2A2 2 0 0 1 19 7l2 6v4H3z"/><circle cx="7.5" cy="13.5" r=".5"/><circle cx="16.5" cy="13.5" r=".5"/></symbol>
+    <symbol id="i-menu" viewBox="0 0 24 24"><path d="M4 4h16v16H4z"/><path d="M8 9h8M8 13h8M8 17h5"/></symbol>
+    <symbol id="i-cup" viewBox="0 0 24 24"><path d="M6 3h12l-1.5 18h-9z"/><path d="M6.5 8h11"/><path d="M14 3l2-2"/></symbol>
+  </svg>
+
+  <a class="skip" href="#contenu">Aller au contenu</a>
+
+  <!-- ============ En-tête ============ -->
+  <header class="nav" data-nav>
+    <div class="wrap nav__in">
+      <a class="brand" href="#accueil" aria-label="AFC Restaurant, retour en haut">
+        <img src="images/logo-afc.webp" alt="" width="46" height="46">
+        <span class="brand__txt">
+          <span class="brand__name">AFC Restaurant</span>
+          <span class="brand__sub">Amel's Fried Chicken</span>
+        </span>
+      </a>
+      <nav class="nav__links" aria-label="Navigation principale">
+        <a href="#poulet-pane">Le poulet pané</a>
+        <a href="#plats">Nos plats</a>
+        <a href="#carte">La carte</a>
+        <a href="#lieu">Le restaurant</a>
+        <a href="#visite">Nous trouver</a>
+      </nav>
+      <a class="btn btn--light nav__cta" href="tel:+22776691646"><svg class="ico" aria-hidden="true"><use href="#i-phone"/></svg>Commander</a>
+      <button class="nav__toggle" type="button" aria-expanded="false" aria-controls="menu-mobile">
+        <span class="sr">Ouvrir le menu</span>
+        <span class="nav__bars" aria-hidden="true"></span>
+      </button>
+    </div>
+    <div class="menu-mobile" id="menu-mobile" hidden>
+      <nav aria-label="Menu mobile">
+        <a href="#poulet-pane"><span>01</span>Le poulet pané</a>
+        <a href="#plats"><span>02</span>Nos plats</a>
+        <a href="#carte"><span>03</span>La carte complète</a>
+        <a href="#lieu"><span>04</span>Le restaurant</a>
+        <a href="#livraison"><span>05</span>Livraison</a>
+        <a href="#visite"><span>06</span>Nous trouver</a>
+      </nav>
+      <div class="menu-mobile__foot">
+        <p>Tous les jours, 11h à 1h<br>En face du Centre aéré, Niamey</p>
+        <a class="btn btn--light btn--block" href="tel:+22776691646"><svg class="ico" aria-hidden="true"><use href="#i-phone"/></svg>Appeler le 76 69 16 46</a>
+      </div>
+    </div>
+  </header>
+
+  <main id="contenu">
+
+    <!-- ============ Accueil ============ -->
+    <section class="hero" id="accueil" aria-labelledby="titre-accueil">
+      <div class="hero__text">
+        <p class="eyebrow eyebrow--light">AFC Restaurant, Niamey</p>
+        <h1 id="titre-accueil">Le poulet pané, <br><em>doux et croustillant.</em></h1>
+        <p class="hero__lead">Notre spécialité, servie chaude avec frites et sauces. Et toute une carte autour : tiep, riz yassa, grillades, sandwichs et boissons. Sur place, à emporter ou livré chez vous.</p>
+        <div class="hero__actions">
+          <a class="btn btn--light" href="tel:+22776691646"><svg class="ico" aria-hidden="true"><use href="#i-phone"/></svg>Commander au 76 69 16 46</a>
+          <a class="btn btn--ghost" href="#carte">Voir la carte</a>
+        </div>
+        <a class="hero__also" href="#plats">
+          <span class="hero__thumbs" aria-hidden="true">
+            <img src="images/tchep-rouge.webp" alt="" width="1179" height="498">
+            <img src="images/ailes-grillees.webp" alt="" width="707" height="459">
+            <img src="images/riz-yassa.webp" alt="" width="1179" height="445">
+            <img src="images/alloco.webp" alt="" width="328" height="340">
+          </span>
+          <span class="hero__also-txt"><strong>Aussi au menu</strong> Tiep, yassa, grillades, alloco <span aria-hidden="true">&rarr;</span></span>
+        </a>
+        <ul class="hero__facts">
+          <li><strong>7j/7</strong><span>de 11h à 1h</span></li>
+          <li><strong>Livraison</strong><span>dans Niamey</span></li>
+          <li><strong>Parking</strong><span>gratuit</span></li>
+        </ul>
+      </div>
+      <figure class="hero__media">
+        <img src="images/pub-poulet.webp" alt="Un client tient un pilon de poulet pané et la box rouge AFC remplie de frites" width="838" height="1179" fetchpriority="high">
+      </figure>
+    </section>
+
+    <!-- ============ Le poulet pané (la spécialité) ============ -->
+    <section class="section section--cream" id="poulet-pane" aria-labelledby="titre-pane">
+      <div class="wrap signature">
+        <div class="signature__media">
+          <figure class="signature__main"><img src="images/poulet-pane-zoom.webp" alt="Pilons de poulet pané dorés, frites maison et sauces sur un plateau" width="943" height="1179" loading="lazy"></figure>
+          <figure class="signature__small"><img src="images/plateau-frites.webp" alt="Panier de poulet pané, frites et trois sauces" width="338" height="338" loading="lazy"></figure>
+          <span class="signature__badge" aria-hidden="true">Notre<br><em>spécialité</em></span>
+        </div>
+        <div class="signature__text">
+          <p class="eyebrow">Notre spécialité</p>
+          <h2 id="titre-pane">Le poulet pané qui a fait <em>notre nom</em></h2>
+          <p class="signature__lead">Une panure dorée qui croustille, une viande tendre et juteuse dessous. La recette de la maison, à déguster à la pièce, en box ou à partager.</p>
+          <ul class="formats">
+            <li>
+              <div><h3>En lot</h3><p>De 4 à 15 pièces : ailes, pilons et cuisses</p></div>
+              <span class="formats__price">dès 3 000 F CFA</span>
+            </li>
+            <li>
+              <div><h3>En box</h3><p>Avec frites et boisson, jusqu'à 15 pièces</p></div>
+              <span class="formats__price">dès 4 500 F CFA</span>
+            </li>
+            <li>
+              <div><h3>Tenders, nuggets et wings</h3><p>Pour grignoter ou compléter la table</p></div>
+              <span class="formats__price">dès 1 750 F CFA</span>
+            </li>
+            <li>
+              <div><h3>Chicken burger</h3><p>En menu avec frite et boisson : 4 000 F CFA</p></div>
+              <span class="formats__price">3 000 F CFA</span>
+            </li>
+          </ul>
+          <div class="signature__actions">
+            <a class="btn btn--red" href="tel:+22776691646"><svg class="ico" aria-hidden="true"><use href="#i-phone"/></svg>Commander du poulet pané</a>
+            <a class="link-arrow" href="#c-poulet">Tous les prix du poulet <span aria-hidden="true">&rarr;</span></a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ Nos plats ============ -->
+    <section class="section section--paper" id="plats" aria-labelledby="titre-plats">
+      <div class="wrap">
+        <div class="section-head section-head--row">
+          <div>
+            <p class="eyebrow">Au menu aussi</p>
+            <h2 id="titre-plats">Tiep, riz, grillades <em>et bien plus</em></h2>
+          </div>
+          <p class="section-head__lead">Les grands plats de chez nous, les grillades, les sandwichs et les accompagnements, servis généreusement.</p>
+        </div>
+
+        <div class="dishes">
+          <article class="dish">
+            <figure class="dish__img"><img src="images/tchep-rouge.webp" alt="Tiep rouge au poulet servi dans un plat en bois" width="1179" height="498" loading="lazy" style="object-position: 38% 50%"></figure>
+            <p class="dish__tag">Plat</p>
+            <div class="dish__body"><h3>Tiep rouge au poulet</h3><p class="dish__price">4 000 F CFA</p></div>
+          </article>
+          <article class="dish">
+            <figure class="dish__img"><img src="images/tchiep-poisson.webp" alt="Tiep au poisson braisé, légumes et trois sauces sur un plateau" width="800" height="1000" loading="lazy" style="object-position: 50% 20%"></figure>
+            <p class="dish__tag">Plat</p>
+            <div class="dish__body"><h3>Tiep au poisson</h3><p class="dish__price">5 000 F CFA</p></div>
+          </article>
+          <article class="dish">
+            <figure class="dish__img"><img src="images/riz-yassa.webp" alt="Riz blanc et sauce yassa au poulet dans un plat en bois" width="1179" height="445" loading="lazy" style="object-position: 30% 50%"></figure>
+            <p class="dish__tag">Plat</p>
+            <div class="dish__body"><h3>Riz sauce yassa</h3><p class="dish__price">4 000 F CFA</p></div>
+          </article>
+          <article class="dish">
+            <figure class="dish__img"><img src="images/ailes-grillees.webp" alt="Ailes de poulet grillées sur une planche en bois" width="707" height="459" loading="lazy"></figure>
+            <p class="dish__tag">Grillade</p>
+            <div class="dish__body"><h3>Ailes grillées</h3><p class="dish__price">3 000 F CFA</p></div>
+          </article>
+          <article class="dish">
+            <figure class="dish__img"><img src="images/poisson-grille.webp" alt="Poisson grillé entier au citron sur une planche en bois" width="426" height="190" loading="lazy"></figure>
+            <p class="dish__tag">Grillade</p>
+            <div class="dish__body"><h3>Poisson grillé</h3><p class="dish__price">3 000 F CFA</p></div>
+          </article>
+          <article class="dish">
+            <figure class="dish__img"><img src="images/sandwich-poulet.webp" alt="Sandwich au poulet garni de crudités et de sauce" width="819" height="550" loading="lazy" style="object-position: 60% 40%"></figure>
+            <p class="dish__tag">Sandwich</p>
+            <div class="dish__body"><h3>Sandwich poulet</h3><p class="dish__price">2 500 F CFA</p></div>
+          </article>
+          <article class="dish">
+            <figure class="dish__img"><img src="images/alloco.webp" alt="Panier d'alloco, bananes plantains frites" width="328" height="340" loading="lazy"></figure>
+            <p class="dish__tag">Accompagnement</p>
+            <div class="dish__body"><h3>Alloco</h3><p class="dish__price">dès 1 000 F CFA</p></div>
+          </article>
+          <article class="dish">
+            <figure class="dish__img"><img src="images/frites.webp" alt="Panier de frites dorées" width="291" height="308" loading="lazy"></figure>
+            <p class="dish__tag">Accompagnement</p>
+            <div class="dish__body"><h3>Frites</h3><p class="dish__price">1 000 F CFA</p></div>
+          </article>
+        </div>
+        <div class="dishes__foot">
+          <a class="btn btn--dark" href="#carte"><svg class="ico" aria-hidden="true"><use href="#i-menu"/></svg>Voir toute la carte et les boissons</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ La carte complète ============ -->
+    <section class="section section--dark" id="carte" aria-labelledby="titre-carte">
+      <div class="wrap">
+        <div class="section-head section-head--center">
+          <p class="eyebrow eyebrow--gold">Le menu</p>
+          <h2 id="titre-carte">La carte <em>complète</em></h2>
+          <p class="section-head__lead">Tous nos plats et boissons. Prix en francs CFA, paiement en espèces.</p>
+        </div>
+
+        <nav class="chips" aria-label="Rubriques de la carte">
+          <a href="#c-poulet">Poulet pané</a>
+          <a href="#c-tenders">Tenders et wings</a>
+          <a href="#c-plats">Riz, tiep et atiéké</a>
+          <a href="#c-grillades">Grillades</a>
+          <a href="#c-sandwichs">Burgers et sandwichs</a>
+          <a href="#c-cote">Accompagnements</a>
+          <a href="#c-boissons">Boissons</a>
+        </nav>
+
+        <div class="menu-grid">
+
+          <section class="menu-cat" id="c-poulet" aria-labelledby="t-poulet">
+            <header class="menu-cat__head">
+              <img src="images/poulet-main.webp" alt="" width="338" height="338" loading="lazy">
+              <h3 id="t-poulet">Poulet pané</h3>
+            </header>
+            <p class="menu-cat__sub">Lots par pièces</p>
+            <ul class="items">
+              <li><span class="item__name">4 pièces</span><span class="item__dots"></span><span class="item__price">3 000</span><span class="item__desc">2 ailes, 2 pilons</span></li>
+              <li><span class="item__name">6 pièces</span><span class="item__dots"></span><span class="item__price">5 500</span><span class="item__desc">3 ailes, 2 pilons, 1 cuisse</span></li>
+              <li><span class="item__name">10 pièces</span><span class="item__dots"></span><span class="item__price">9 000</span><span class="item__desc">5 ailes, 3 pilons, 2 cuisses</span></li>
+              <li><span class="item__name">15 pièces</span><span class="item__dots"></span><span class="item__price">14 000</span><span class="item__desc">6 ailes, 5 pilons, 4 cuisses</span></li>
+            </ul>
+            <p class="menu-cat__sub">Box avec frite et boisson</p>
+            <ul class="items">
+              <li><span class="item__name">Box 4 pièces</span><span class="item__dots"></span><span class="item__price">4 500</span><span class="item__desc">2 ailes, 2 pilons</span></li>
+              <li><span class="item__name">Box 6 pièces</span><span class="item__dots"></span><span class="item__price">7 000</span><span class="item__desc">2 ailes, 2 pilons, 2 cuisses</span></li>
+              <li><span class="item__name">Box 10 pièces</span><span class="item__dots"></span><span class="item__price">10 500</span><span class="item__desc">4 ailes, 2 pilons, 2 cuisses, 2 tenders</span></li>
+              <li><span class="item__name">Box 15 pièces</span><span class="item__dots"></span><span class="item__price">15 000</span><span class="item__desc">4 ailes, 3 pilons, 3 cuisses, 3 tenders, 2 frites, 2 boissons</span></li>
+            </ul>
+          </section>
+
+          <section class="menu-cat" id="c-tenders" aria-labelledby="t-tenders">
+            <header class="menu-cat__head">
+              <img src="images/plateau-frites.webp" alt="" width="338" height="338" loading="lazy">
+              <h3 id="t-tenders">Tenders, nuggets et wings</h3>
+            </header>
+            <ul class="items">
+              <li><span class="item__name">Tenders, 3 pièces</span><span class="item__dots"></span><span class="item__price">2 500</span></li>
+              <li><span class="item__name">Tenders, 6 pièces</span><span class="item__dots"></span><span class="item__price">4 500</span></li>
+              <li><span class="item__name">Tenders, 10 pièces</span><span class="item__dots"></span><span class="item__price">7 000</span></li>
+              <li><span class="item__name">Nuggets, 6 pièces</span><span class="item__dots"></span><span class="item__price">1 750</span></li>
+              <li><span class="item__name">Nuggets, 10 pièces</span><span class="item__dots"></span><span class="item__price">3 000</span></li>
+              <li><span class="item__name">Nuggets, 15 pièces</span><span class="item__dots"></span><span class="item__price">4 500</span></li>
+              <li><span class="item__name">Buffalo wings, 6 pièces</span><span class="item__dots"></span><span class="item__price">3 000</span></li>
+              <li><span class="item__name">Buffalo wings, 10 pièces</span><span class="item__dots"></span><span class="item__price">4 500</span></li>
+              <li><span class="item__name">Buffalo wings, 15 pièces</span><span class="item__dots"></span><span class="item__price">6 000</span></li>
+            </ul>
+          </section>
+
+          <section class="menu-cat" id="c-plats" aria-labelledby="t-plats">
+            <header class="menu-cat__head">
+              <img src="images/tiep-poulet.webp" alt="" width="583" height="582" loading="lazy">
+              <h3 id="t-plats">Riz, tiep et atiéké</h3>
+            </header>
+            <ul class="items">
+              <li><span class="item__name">Riz au gras ou blanc, cuisse</span><span class="item__dots"></span><span class="item__price">4 000</span><span class="item__desc">Cuisse, alloco, boisson</span></li>
+              <li><span class="item__name">Riz au gras ou blanc, pilons</span><span class="item__dots"></span><span class="item__price">7 500</span><span class="item__desc">Pilons, alloco, boisson</span></li>
+              <li><span class="item__name">Riz blanc sauce yassa</span><span class="item__dots"></span><span class="item__price">4 000</span><span class="item__desc">Poulet, boisson</span></li>
+              <li><span class="item__name">Riz blanc sauce mafé</span><span class="item__dots"></span><span class="item__price">3 000</span><span class="item__desc">Viande de mouton, boisson</span></li>
+              <li><span class="item__name">Riz blanc sauce rouge</span><span class="item__dots"></span><span class="item__price">3 000</span><span class="item__desc">Poulet, boisson</span></li>
+              <li><span class="item__name">Tiep rouge ou blanc, poulet</span><span class="item__dots"></span><span class="item__price">4 000</span><span class="item__desc">Légumes, boisson</span></li>
+              <li><span class="item__name">Tiep rouge ou blanc, poisson</span><span class="item__dots"></span><span class="item__price">5 000</span><span class="item__desc">Légumes, boisson</span></li>
+              <li><span class="item__name">Atiéké poulet</span><span class="item__dots"></span><span class="item__price">4 000</span><span class="item__desc">Alloco, boisson</span></li>
+              <li><span class="item__name">Atiéké poisson</span><span class="item__dots"></span><span class="item__price">5 000</span><span class="item__desc">Alloco, boisson</span></li>
+              <li><span class="item__name">Légumes sautés au poulet</span><span class="item__dots"></span><span class="item__price">4 000</span><span class="item__desc">Poivron, oignon, carotte, alloco</span></li>
+            </ul>
+          </section>
+
+          <section class="menu-cat" id="c-grillades" aria-labelledby="t-grillades">
+            <header class="menu-cat__head">
+              <img src="images/ailes-grillees.webp" alt="" width="707" height="459" loading="lazy">
+              <h3 id="t-grillades">Grillades et assiettes</h3>
+            </header>
+            <ul class="items">
+              <li><span class="item__name">Ailes grillées</span><span class="item__dots"></span><span class="item__price">3 000</span></li>
+              <li><span class="item__name">Menu ailes grillées</span><span class="item__dots"></span><span class="item__price">4 500</span><span class="item__desc">Frites ou alloco, boisson</span></li>
+              <li><span class="item__name">Poisson grillé</span><span class="item__dots"></span><span class="item__price">3 000</span></li>
+              <li><span class="item__name">Menu poisson grillé</span><span class="item__dots"></span><span class="item__price">4 500</span><span class="item__desc">Frites ou alloco, boisson</span></li>
+              <li><span class="item__name">Poulet entier</span><span class="item__dots"></span><span class="item__price">7 000</span><span class="item__desc">Légumes sautés</span></li>
+              <li><span class="item__name">Demi poulet</span><span class="item__dots"></span><span class="item__price">3 500</span><span class="item__desc">Légumes sautés</span></li>
+              <li><span class="item__name">Cordon bleu</span><span class="item__dots"></span><span class="item__price">4 000</span></li>
+              <li><span class="item__name">Tenders en plat</span><span class="item__dots"></span><span class="item__price">3 000</span></li>
+            </ul>
+          </section>
+
+          <section class="menu-cat" id="c-sandwichs" aria-labelledby="t-sandwichs">
+            <header class="menu-cat__head">
+              <img src="images/sandwich-poulet.webp" alt="" width="819" height="550" loading="lazy">
+              <h3 id="t-sandwichs">Burgers et sandwichs</h3>
+            </header>
+            <ul class="items">
+              <li><span class="item__name">Chicken burger</span><span class="item__dots"></span><span class="item__price">3 000</span></li>
+              <li><span class="item__name">Menu chicken burger</span><span class="item__dots"></span><span class="item__price">4 000</span><span class="item__desc">Frite, boisson</span></li>
+              <li><span class="item__name">Wrap poulet</span><span class="item__dots"></span><span class="item__price">3 500</span><span class="item__desc">Crudités, cheddar, poulet, sauce</span></li>
+              <li><span class="item__name">Sandwich poulet</span><span class="item__dots"></span><span class="item__price">2 500</span><span class="item__desc">Crudités, poulet, sauce</span></li>
+            </ul>
+          </section>
+
+          <section class="menu-cat" id="c-cote" aria-labelledby="t-cote">
+            <header class="menu-cat__head">
+              <img src="images/alloco.webp" alt="" width="328" height="340" loading="lazy">
+              <h3 id="t-cote">Accompagnements</h3>
+            </header>
+            <ul class="items">
+              <li><span class="item__name">Frites</span><span class="item__dots"></span><span class="item__price">1 000</span></li>
+              <li><span class="item__name">Alloco moyen</span><span class="item__dots"></span><span class="item__price">1 000</span></li>
+              <li><span class="item__name">Alloco grand</span><span class="item__dots"></span><span class="item__price">1 500</span></li>
+              <li><span class="item__name">Beignets M</span><span class="item__dots"></span><span class="item__price">1 000</span></li>
+              <li><span class="item__name">Beignets L</span><span class="item__dots"></span><span class="item__price">2 000</span></li>
+              <li><span class="item__name">Beignets XL</span><span class="item__dots"></span><span class="item__price">3 000</span></li>
+            </ul>
+          </section>
+
+          <section class="menu-cat" id="c-boissons" aria-labelledby="t-boissons">
+            <header class="menu-cat__head">
+              <span class="menu-cat__icon" aria-hidden="true"><svg class="ico"><use href="#i-cup"/></svg></span>
+              <h3 id="t-boissons">Boissons</h3>
+            </header>
+            <ul class="items">
+              <li><span class="item__name">Coca-Cola</span><span class="item__dots"></span><span class="item__price">600</span></li>
+              <li><span class="item__name">Fanta</span><span class="item__dots"></span><span class="item__price">600</span></li>
+              <li><span class="item__name">Sprite</span><span class="item__dots"></span><span class="item__price">600</span></li>
+              <li><span class="item__name">Ira</span><span class="item__dots"></span><span class="item__price">700</span></li>
+              <li><span class="item__name">Jus naturel</span><span class="item__dots"></span><span class="item__price">500</span></li>
+              <li><span class="item__name">Red Bull</span><span class="item__dots"></span><span class="item__price">1 000</span></li>
+              <li><span class="item__name">Monster</span><span class="item__dots"></span><span class="item__price">1 000</span></li>
+              <li><span class="item__name">Power Malt</span><span class="item__dots"></span><span class="item__price">1 000</span></li>
+              <li><span class="item__name">Double Seven</span><span class="item__dots"></span><span class="item__price">1 000</span></li>
+            </ul>
+          </section>
+
+        </div>
+
+        <div class="carte__foot">
+          <button class="btn btn--ghost" type="button" data-open-carte="0"><svg class="ico" aria-hidden="true"><use href="#i-menu"/></svg>Voir la carte officielle en images</button>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ Le restaurant ============ -->
+    <section class="section section--cream" id="lieu" aria-labelledby="titre-lieu">
+      <div class="wrap lieu">
+        <div class="lieu__text">
+          <p class="eyebrow">Le restaurant</p>
+          <h2 id="titre-lieu">Une adresse <em>chaleureuse,</em> à partager</h2>
+          <p class="lieu__lead">Une salle aux murs orangés, une banquette sous la fresque, une terrasse éclairée le soir. On y vient en famille, entre amis ou seul, pour un déjeuner rapide ou une longue soirée.</p>
+          <ol class="features">
+            <li>
+              <span class="features__n">01</span>
+              <div><h3>Salle et terrasse</h3><p>Une salle climatisée et une terrasse sous les guirlandes.</p></div>
+            </li>
+            <li>
+              <span class="features__n">02</span>
+              <div><h3>Les matchs en direct</h3><p>Les rencontres de football diffusées sur écran.</p></div>
+            </li>
+            <li>
+              <span class="features__n">03</span>
+              <div><h3>Service traiteur</h3><p>Anniversaires, réunions, fêtes : appelez-nous pour composer votre commande.</p></div>
+            </li>
+          </ol>
+        </div>
+        <div class="mosaic">
+          <figure class="mosaic__a"><img src="images/salle-orange.webp" alt="La salle intérieure au mur orange, tables noires, chaises blanches et écran de télévision" width="1179" height="884" loading="lazy"></figure>
+          <figure class="mosaic__b"><img src="images/salle-banquette.webp" alt="La banquette en bois sous une grande fresque de plats" width="1179" height="884" loading="lazy"></figure>
+          <figure class="mosaic__c"><img src="images/facade-soiree.webp" alt="Clients attablés sur la terrasse d'AFC Restaurant en soirée" width="1103" height="651" loading="lazy"></figure>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ Livraison ============ -->
+    <section class="section section--red" id="livraison" aria-labelledby="titre-livraison">
+      <div class="wrap livraison">
+        <div class="livraison__text">
+          <p class="eyebrow eyebrow--light">Livraison et à emporter</p>
+          <h2 id="titre-livraison">Commandez, <em>on vous livre.</em></h2>
+          <p class="livraison__lead">Appelez-nous, choisissez vos plats, nous préparons et livrons chez vous dans Niamey. AFC Restaurant est aussi disponible sur Sahel Delivery.</p>
+          <a class="phone-big" href="tel:+22776691646"><span>Appelez le</span>76 69 16 46</a>
+          <div class="offer">
+            <span class="offer__tag">Formule</span>
+            <span class="offer__name">Poulet grillé, frites et alloco</span>
+            <span class="offer__price">5 000 F CFA</span>
+          </div>
+        </div>
+        <figure class="livraison__img"><img src="images/seau-afc.webp" alt="Un client pose le seau de poulet AFC sur sa tête, l'air ravi" width="730" height="1018" loading="lazy"></figure>
+      </div>
+    </section>
+
+    <!-- ============ Nous trouver ============ -->
+    <section class="section section--cream" id="visite" aria-labelledby="titre-visite">
+      <div class="wrap visite">
+        <figure class="visite__img"><img src="images/facade-nuit.webp" alt="La façade d'AFC Restaurant le soir, enseigne rouge allumée et terrasse sous les guirlandes" width="1179" height="884" loading="lazy"></figure>
+        <div class="visite__card">
+          <p class="eyebrow">Nous trouver</p>
+          <h2 id="titre-visite">En face du <em>Centre aéré,</em> Niamey</h2>
+          <p class="open-now" data-open-now><span class="dot" aria-hidden="true"></span><span data-open-text>Ouvert tous les jours, 11h à 1h</span></p>
+          <ul class="hours" data-hours>
+            <li data-day="1"><span>Lundi</span><span>11h à 1h</span></li>
+            <li data-day="2"><span>Mardi</span><span>11h à 1h</span></li>
+            <li data-day="3"><span>Mercredi</span><span>11h à 1h</span></li>
+            <li data-day="4"><span>Jeudi</span><span>11h à 1h</span></li>
+            <li data-day="5"><span>Vendredi</span><span>11h à 1h</span></li>
+            <li data-day="6"><span>Samedi</span><span>11h à 1h</span></li>
+            <li data-day="0"><span>Dimanche</span><span>11h à 1h</span></li>
+          </ul>
+          <dl class="infos">
+            <div><dt><svg class="ico" aria-hidden="true"><use href="#i-phone"/></svg>Téléphone</dt><dd><a class="u" href="tel:+22776691646">+227 76 69 16 46</a></dd></div>
+            <div><dt><svg class="ico" aria-hidden="true"><use href="#i-cash"/></svg>Paiement</dt><dd>Espèces uniquement</dd></div>
+            <div><dt><svg class="ico" aria-hidden="true"><use href="#i-car"/></svg>Parking</dt><dd>Gratuit</dd></div>
+          </dl>
+          <a class="btn btn--dark" href="https://www.google.com/maps/search/?api=1&amp;query=AFC+Restaurant+Centre+a%C3%A9r%C3%A9+Niamey" target="_blank" rel="noopener"><svg class="ico" aria-hidden="true"><use href="#i-pin"/></svg>Ouvrir l'itinéraire</a>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- ============ Pied de page ============ -->
+  <footer class="footer">
+    <div class="wrap">
+      <div class="footer__top">
+        <div class="footer__brand">
+          <img src="images/logo-afc.webp" alt="Logo AFC Restaurant" width="84" height="84" loading="lazy">
+          <p class="footer__slogan">Le bon goût <em>à chaque bouchée.</em></p>
+        </div>
+        <div>
+          <h3>Adresse</h3>
+          <p><a class="u" href="https://www.google.com/maps/search/?api=1&amp;query=AFC+Restaurant+Centre+a%C3%A9r%C3%A9+Niamey" target="_blank" rel="noopener">En face du Centre aéré<br>Niamey, Niger</a></p>
+        </div>
+        <div>
+          <h3>Horaires</h3>
+          <p>Tous les jours<br>11h à 1h du matin</p>
+        </div>
+        <div>
+          <h3>Contact</h3>
+          <p><a class="u" href="tel:+22776691646">+227 76 69 16 46</a><br>
+          <a class="u" href="https://www.facebook.com/search/top?q=AFC%20Restaurant%20Niamey" target="_blank" rel="noopener">Facebook</a></p>
+        </div>
+      </div>
+      <div class="footer__legal">
+        <p>&copy; <span data-year>2026</span> AFC Restaurant, Amel's Fried Chicken. Niamey, Niger.</p>
+        <p>Photos : AFC Restaurant et ses clients.</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Barre d'actions mobile -->
+  <nav class="actionbar" aria-label="Actions rapides">
+    <a class="btn btn--light" href="tel:+22776691646"><svg class="ico" aria-hidden="true"><use href="#i-phone"/></svg>Appeler</a>
+    <a class="btn btn--ghost" href="#carte"><svg class="ico" aria-hidden="true"><use href="#i-menu"/></svg>La carte</a>
+  </nav>
+
+  <!-- Carte officielle en images -->
+  <dialog class="lightbox" id="carte-images" aria-label="La carte d'AFC Restaurant en images">
+    <div class="lightbox__bar">
+      <p class="lightbox__title" data-carte-title>Poulet</p>
+      <div class="lightbox__ctrl">
+        <button type="button" class="lb-btn" data-carte-prev>Précédente</button>
+        <button type="button" class="lb-btn" data-carte-next>Suivante</button>
+        <button type="button" class="lb-btn lb-btn--close" data-carte-close>Fermer</button>
+      </div>
+    </div>
+    <div class="lightbox__img">
+      <img src="images/carte-poulet.webp" alt="Carte du poulet avec les prix" width="1179" height="836" loading="lazy" data-carte-img>
+    </div>
+  </dialog>
+
+  <script src="js/main.js?v=5" defer></script>
+</body>
+</html>
