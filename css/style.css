@@ -367,14 +367,6 @@ figure:hover img { transform: scale(1.04); }
 }
 .phone-big span { font: 600 12.5px/1 var(--sans); letter-spacing: .22em; text-transform: uppercase; color: #FFE3A3; margin-bottom: 14px; }
 .phone-big:hover { color: #FFE3A3; }
-.offer {
-  display: flex; align-items: center; flex-wrap: wrap; gap: 10px 18px;
-  margin-top: 36px; padding: 18px 22px; max-width: 540px;
-  border: 1px solid rgba(255, 255, 255, .45); border-radius: var(--radius);
-}
-.offer__tag { font: 700 11px/1 var(--sans); letter-spacing: .18em; text-transform: uppercase; background: var(--gold); color: var(--ink); padding: 6px 9px; border-radius: 2px; }
-.offer__name { font-size: 17px; }
-.offer__price { font: italic 500 26px/1 var(--serif); margin-left: auto; }
 .livraison__img { grid-column: 9 / span 4; aspect-ratio: 4 / 5; background: var(--red-dark); box-shadow: 18px 18px 0 0 rgba(0, 0, 0, .16); }
 
 /* ---------- Nous trouver ---------- */
@@ -512,7 +504,6 @@ figure:hover img { transform: scale(1.04); }
   .mosaic__a { grid-row: auto; grid-column: 1 / -1; aspect-ratio: 4 / 3; }
   .mosaic__b, .mosaic__c { aspect-ratio: 1 / 1; }
 
-  .offer__price { margin-left: 0; }
 
   .visite__card { margin: -48px 12px 0; padding: 28px 22px; }
   .hours { grid-template-columns: 1fr; }

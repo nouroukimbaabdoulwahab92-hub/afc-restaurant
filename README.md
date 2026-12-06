@@ -22,4 +22,4 @@ Le site est statique : il suffit d'ouvrir `index.html` ou de déposer ces fichie
 
 - Le lien Sahel Delivery
 - Les droits sur certaines photos, qui viennent d'avis Google
-- La formule à 5 000 F CFA et les horaires
+- Les horaires
