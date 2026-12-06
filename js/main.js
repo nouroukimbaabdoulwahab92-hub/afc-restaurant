@@ -8,7 +8,17 @@
 */
 
 /* ---------- Réglages faciles à modifier ---------- */
-const HORAIRES = { ouverture: 11, fermeture: 1 }; // 11h à 1h du matin, tous les jours
+// Horaires par jour (0 = dimanche, 1 = lundi ... 6 = samedi).
+// « fermeture » est l'heure du lendemain matin : 3 = 3h, 1 = 1h.
+const HORAIRES = {
+  0: { ouverture: 10, fermeture: 1 }, // dimanche : 10h à 1h
+  1: { ouverture: 10, fermeture: 3 }, // lundi : 10h à 3h
+  2: { ouverture: 10, fermeture: 3 },
+  3: { ouverture: 10, fermeture: 3 },
+  4: { ouverture: 10, fermeture: 3 },
+  5: { ouverture: 10, fermeture: 3 },
+  6: { ouverture: 10, fermeture: 3 }, // samedi : 10h à 3h
+};
 const CARTES = [
   { titre: "Poulet", src: "images/carte-poulet.webp", alt: "Carte du poulet avec les prix" },
   { titre: "Plats", src: "images/carte-plats.webp", alt: "Carte des plats et grillades avec les prix" },
@@ -16,6 +26,19 @@ const CARTES = [
 ];
 
 /* ---------- 1. Ouvert maintenant ---------- */
+// Le service de la veille continue après minuit jusqu'à son heure de fermeture
+// (par exemple samedi soir jusqu'à dimanche 3h).
+function calculerEtat(jour, heure) {
+  const veille = (jour + 6) % 7;
+  if (heure < HORAIRES[veille].fermeture) {
+    return { ouvert: true, jourService: veille, fermeture: HORAIRES[veille].fermeture };
+  }
+  if (heure >= HORAIRES[jour].ouverture) {
+    return { ouvert: true, jourService: jour, fermeture: HORAIRES[jour].fermeture };
+  }
+  return { ouvert: false, jourService: jour, ouverture: HORAIRES[jour].ouverture };
+}
+
 (function ouvertMaintenant() {
   let heure, jour;
   try {
@@ -30,17 +53,17 @@ const CARTES = [
     jour = d.getUTCDay();
   }
 
-  // Avant 1h du matin, on est encore dans la soirée de la veille.
-  const jourService = heure < HORAIRES.fermeture ? (jour + 6) % 7 : jour;
-  const ligne = document.querySelector(`[data-hours] li[data-day="${jourService}"]`);
+  const etat = calculerEtat(jour, heure);
+  const ligne = document.querySelector(`[data-hours] li[data-day="${etat.jourService}"]`);
   if (ligne) ligne.classList.add("is-today");
 
   const bloc = document.querySelector("[data-open-now]");
   const texte = document.querySelector("[data-open-text]");
   if (!bloc || !texte) return;
-  const ouvert = heure >= HORAIRES.ouverture || heure < HORAIRES.fermeture;
-  bloc.classList.add(ouvert ? "is-open" : "is-closed");
-  texte.textContent = ouvert ? "Ouvert maintenant, jusqu'à 1h" : "Fermé pour le moment, ouverture à 11h";
+  bloc.classList.add(etat.ouvert ? "is-open" : "is-closed");
+  texte.textContent = etat.ouvert
+    ? `Ouvert maintenant, jusqu'à ${etat.fermeture}h`
+    : `Fermé pour le moment, ouverture à ${etat.ouverture}h`;
 })();
 
 /* ---------- 2. En-tête et menu mobile ---------- */

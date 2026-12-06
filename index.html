@@ -4,10 +4,10 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>AFC Restaurant, Niamey | Le bon goût à chaque bouchée</title>
-  <meta name="description" content="AFC Restaurant à Niamey, en face du Centre aéré : le poulet pané doux et croustillant, tiep, riz yassa, grillades, sandwichs et boissons. Ouvert tous les jours de 11h à 1h. Livraison au 76 69 16 46.">
+  <meta name="description" content="AFC Restaurant à Niamey, en face du Centre aéré : le poulet pané doux et croustillant, tiep, riz yassa, grillades, sandwichs et boissons. Ouvert du lundi au samedi de 10h à 3h, le dimanche de 10h à 1h. Livraison au 76 69 16 46.">
   <meta name="theme-color" content="#C8161D">
   <meta property="og:title" content="AFC Restaurant, Niamey">
-  <meta property="og:description" content="Le poulet pané doux et croustillant, et toute une carte de plats. Tous les jours de 11h à 1h, en face du Centre aéré.">
+  <meta property="og:description" content="Le poulet pané doux et croustillant, et toute une carte de plats. Du lundi au samedi de 10h à 3h, le dimanche de 10h à 1h, en face du Centre aéré.">
   <meta property="og:image" content="images/og-afc.jpg">
   <meta property="og:type" content="restaurant">
   <link rel="icon" type="image/png" href="images/favicon.png">
@@ -24,7 +24,7 @@
     "servesCuisine": ["Poulet pané", "Grillades", "Cuisine africaine"],
     "telephone": "+227 76 69 16 46",
     "address": { "@type": "PostalAddress", "streetAddress": "En face du Centre aéré", "addressLocality": "Niamey", "addressCountry": "NE" },
-    "openingHours": "Mo-Su 11:00-01:00",
+    "openingHours": ["Mo-Sa 10:00-03:00", "Su 10:00-01:00"],
     "priceRange": "500 - 15 000 F CFA",
     "paymentAccepted": "Espèces",
     "image": "images/og-afc.jpg",
@@ -78,7 +78,7 @@
         <a href="#visite"><span>06</span>Nous trouver</a>
       </nav>
       <div class="menu-mobile__foot">
-        <p>Tous les jours, 11h à 1h<br>En face du Centre aéré, Niamey</p>
+        <p>Lundi au samedi, 10h à 3h<br>Dimanche, 10h à 1h<br>En face du Centre aéré, Niamey</p>
         <a class="btn btn--light btn--block" href="tel:+22776691646"><svg class="ico" aria-hidden="true"><use href="#i-phone"/></svg>Appeler le 76 69 16 46</a>
       </div>
     </div>
@@ -106,7 +106,7 @@
           <span class="hero__also-txt"><strong>Aussi au menu</strong> Tiep, yassa, grillades, alloco <span aria-hidden="true">&rarr;</span></span>
         </a>
         <ul class="hero__facts">
-          <li><strong>7j/7</strong><span>de 11h à 1h</span></li>
+          <li><strong>7j/7</strong><span>dès 10h</span></li>
           <li><strong>Livraison</strong><span>dans Niamey</span></li>
           <li><strong>Parking</strong><span>gratuit</span></li>
         </ul>
@@ -413,15 +413,15 @@
         <div class="visite__card">
           <p class="eyebrow">Nous trouver</p>
           <h2 id="titre-visite">En face du <em>Centre aéré,</em> Niamey</h2>
-          <p class="open-now" data-open-now><span class="dot" aria-hidden="true"></span><span data-open-text>Ouvert tous les jours, 11h à 1h</span></p>
+          <p class="open-now" data-open-now><span class="dot" aria-hidden="true"></span><span data-open-text>Lundi au samedi 10h à 3h, dimanche 10h à 1h</span></p>
           <ul class="hours" data-hours>
-            <li data-day="1"><span>Lundi</span><span>11h à 1h</span></li>
-            <li data-day="2"><span>Mardi</span><span>11h à 1h</span></li>
-            <li data-day="3"><span>Mercredi</span><span>11h à 1h</span></li>
-            <li data-day="4"><span>Jeudi</span><span>11h à 1h</span></li>
-            <li data-day="5"><span>Vendredi</span><span>11h à 1h</span></li>
-            <li data-day="6"><span>Samedi</span><span>11h à 1h</span></li>
-            <li data-day="0"><span>Dimanche</span><span>11h à 1h</span></li>
+            <li data-day="1"><span>Lundi</span><span>10h à 3h</span></li>
+            <li data-day="2"><span>Mardi</span><span>10h à 3h</span></li>
+            <li data-day="3"><span>Mercredi</span><span>10h à 3h</span></li>
+            <li data-day="4"><span>Jeudi</span><span>10h à 3h</span></li>
+            <li data-day="5"><span>Vendredi</span><span>10h à 3h</span></li>
+            <li data-day="6"><span>Samedi</span><span>10h à 3h</span></li>
+            <li data-day="0"><span>Dimanche</span><span>10h à 1h</span></li>
           </ul>
           <dl class="infos">
             <div><dt><svg class="ico" aria-hidden="true"><use href="#i-phone"/></svg>Téléphone</dt><dd><a class="u" href="tel:+22776691646">+227 76 69 16 46</a></dd></div>
@@ -449,7 +449,7 @@
         </div>
         <div>
           <h3>Horaires</h3>
-          <p>Tous les jours<br>11h à 1h du matin</p>
+          <p>Lundi au samedi : 10h à 3h<br>Dimanche : 10h à 1h</p>
         </div>
         <div>
           <h3>Contact</h3>
@@ -485,6 +485,6 @@
     </div>
   </dialog>
 
-  <script src="js/main.js?v=5" defer></script>
+  <script src="js/main.js?v=6" defer></script>
 </body>
 </html>

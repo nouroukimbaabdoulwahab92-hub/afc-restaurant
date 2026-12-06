@@ -15,11 +15,10 @@ Le site est statique : il suffit d'ouvrir `index.html` ou de déposer ces fichie
 ## Modifier le site
 
 - **Prix et plats :** dans `index.html`, sections « Nos plats » et « La carte complète ».
-- **Horaires :** dans `index.html` (section « Nous trouver ») et en haut de `js/main.js` (`HORAIRES`).
+- **Horaires :** actuellement du lundi au samedi de 10h à 3h et le dimanche de 10h à 1h. Pour les changer : dans `index.html` (description, données structurées, accueil, menu mobile, section « Nous trouver », pied de page) et en haut de `js/main.js` (`HORAIRES`, un réglage par jour).
 - **Après chaque modification du style ou du script,** augmenter le numéro `?v=` des liens vers `css/style.css` et `js/main.js` dans `index.html`, pour que les visiteurs voient la nouvelle version.
 
 ## À confirmer avec le restaurant
 
 - Le lien Sahel Delivery
 - Les droits sur certaines photos, qui viennent d'avis Google
-- Les horaires
